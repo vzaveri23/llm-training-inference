@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Model weights & checkpoints (too large for git; keep on HF Hub / Runpod volume)
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.ckpt
+checkpoints/
+merged-model/
+outputs/
+wandb/
+
+# Data
+*.jsonl.gz
+*.parquet
+
+# Env/secrets
+.env
+*.pem
+*_key*
+
+# OS/editor
+.DS_Store
+.vscode/
