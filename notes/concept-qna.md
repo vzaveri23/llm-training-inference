@@ -1,0 +1,30 @@
+# Concept Q&A Log
+
+Short TLDRs of clarifying questions asked while working through the roadmap,
+so answers are easy to find again later instead of buried in chat history.
+Organized by stage.
+
+## Stage 4 — GPU memory & the roofline model
+
+**Q: How does batching make decoding compute-bound?**
+Loading a weight matrix from memory is a fixed cost regardless of how many
+sequences use it. Batch size 1: you move the whole model's weights (`W`
+bytes) to do one token's worth of math (~2W FLOPs) → arithmetic intensity
+≈ 2, deep in memory-bound territory. Batch of 32: still only one weight load
+(`W` bytes), but now 32x the FLOPs → arithmetic intensity ≈ 64, pushed toward
+compute-bound. More sequences sharing one weight load = more FLOPs per byte
+moved.
+
+**Q: What does "requests" mean in that context — individual user prompts?**
+Yes. Each request = one independent prompt/conversation from one user. In a
+served model, many different users' in-flight conversations are mid-generation
+at the same moment; a server (like vLLM) batches their *current* decode step
+together into one forward pass so they all share a single weight load.
+"Continuous batching" = the server keeps reshuffling which requests are in
+the batch as some finish and new ones arrive, rather than waiting to fill a
+fixed batch.
+
+**Q: So batching loads weights once per sequence?**
+Correction: once *total* for the whole batch, not once per sequence — that's
+the entire point. Each sequence rides along on one shared load instead of
+paying for its own.
