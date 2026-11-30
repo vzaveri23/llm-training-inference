@@ -4,17 +4,6 @@ Short TLDRs of clarifying questions asked while working through the roadmap,
 so answers are easy to find again later instead of buried in chat history.
 Organized by stage.
 
-## General / career planning
-
-**Q: What's the one course to take for Spark/Kafka/big-data as a beginner, given the Databricks goal?**
-Rather than a separate course, folded Spark and Kafka directly into the
-capstone project instead: PySpark on Databricks Community Edition for
-dataset generation (Stage 5) and a local Kafka broker for streaming
-inference (Stage 9). Reasoning (and the full trade-off writeup) is in
-`decisions/0006-data-processing-spark-databricks.md` and
-`decisions/0007-streaming-kafka.md` — hands-on project experience with the
-actual target-company stack beats a generic course.
-
 ## Stage 5 — fine-tuning (SFT)
 
 **Q: What does SFT look like in simple code — pseudocode and real examples?**
@@ -26,18 +15,6 @@ low-rank adapter matrices get gradients — the base model's weights stay
 frozen. The actual implementation (Hugging Face `Trainer` /
 `SFTTrainer` + `peft` for LoRA) is something I'll build on the Pod when we
 get to Stage 5's apply step, per the "I build, you review" workflow.
-
-## Workflow / tooling
-
-**Q: Will you actually SSH into the Runpod node to write the attention code? Where does the code get written and run?**
-At the time this was asked, the answer was "no direct way in" — that
-turned out to be wrong once the Runpod MCP server (with `exec-pod`) got
-connected. Current, accurate answer: code is authored here, pushed to this
-GitHub repo, pulled onto the Pod via `curl` (raw GitHub URL), and run
-directly inside the Pod's container via `exec-pod` — no SSH key needed,
-no manual copy/paste into Jupyter cells. Output (e.g. diffs against
-`torch.nn.functional.scaled_dot_product_attention`) is captured and
-reported back directly.
 
 ## Stage 4 — GPU memory & the roofline model
 
