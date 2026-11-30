@@ -8,18 +8,30 @@ benchmarks, and the capstone puzzle-solving project.
 ## Structure
 
 ```
-notebooks/              Jupyter notebooks (named <phaseN>-<dayNN>-<topic>.ipynb)
-phase1-foundations/      Days 1-8: tokenization, attention, GPUs/roofline, scaling laws, parallelism
-phase2-finetune/         Days 9-13: SFT + LoRA on the capstone puzzle task
-phase3-rl-packaging/     Days 14-19: GRPO, evaluation, merge/quantize
-phase4-inference/        Days 20-30: KV cache, vLLM, SGLang, TensorRT-LLM, benchmarking
-phase5-scaleout/         Days 31-35: Modal, llm-d, dashboards/cost, final write-up
-scripts/                 Standalone reusable scripts (calculators, reward functions, eval harness configs)
-results/                 Benchmark outputs, plots, logs, W&B run links
+decisions/              Trade-off write-ups for every architecture/tech choice (see below)
+notebooks/              Jupyter notebooks
+phase1-foundations/     Attention, GPU memory/hardware fundamentals (Stages 1-4)
+phase2-finetune/        SFT + LoRA on the capstone puzzle task
+phase3-rl-packaging/    GRPO, evaluation, merge/quantize
+phase4-inference/       KV cache, vLLM, Kafka streaming inference
+phase5-scaleout/        Wrap-up, write-up
+scripts/                Standalone reusable scripts (calculators, reward functions, eval harness configs)
+results/                Benchmark outputs, plots, logs, W&B run links
 ```
 
-Each phase folder's own README (added as I go) links back to the specific
-day(s) in the roadmap doc and lists what landed there.
+The roadmap moved from a fixed day-by-day plan to a self-paced, stage-based
+one; folder names are kept as the original phase buckets, but what lands in
+each is driven by the [roadmap doc](https://claude.ai/code/artifact/25c99dbd-7c0e-467f-943d-d94405e6d671)'s
+current stage list, not a day count.
+
+## Decision log
+
+Every meaningful architecture/technology choice (GPU platform, base model,
+fine-tuning method, RL algorithm, serving engine, Spark vs. plain Python,
+Kafka vs. alternatives, ...) is written up in **[`decisions/`](decisions/)**:
+what was considered, the real trade-offs, and why that option won. The goal
+is that any choice in this repo is one I can actually defend, not just one
+that happened to work.
 
 ## Capstone project
 
@@ -36,13 +48,19 @@ Notebooks and scripts are authored on a rented GPU Pod. To get them in here:
 ```bash
 # one-time, on the Pod
 git clone https://github.com/vzaveri23/llm-training-inference.git
-cd llm-training-inference-roadmap
+cd llm-training-inference
 
 # after each work session
-git add notebooks/ scripts/ results/ phase*/
-git commit -m "day N: <what you did>"
+git add notebooks/ scripts/ results/ phase*/ decisions/
+git commit -m "stage N: <what you did>"
 git push
 ```
 
 (`git` ships on the default Runpod PyTorch template; if missing,
 `apt-get update && apt-get install -y git`.)
+
+Note: `git clone` directly onto the `/workspace` network volume can fail with
+a `chmod ... Operation not permitted` error on some Runpod volume types (the
+filesystem doesn't support changing file permissions). If that happens,
+either clone into the pod's local (non-volume) disk instead, or fetch
+individual files with `curl -O https://raw.githubusercontent.com/vzaveri23/llm-training-inference/main/<path>`.

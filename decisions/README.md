@@ -1,0 +1,24 @@
+# Decision log
+
+Every meaningful architecture/technology choice in this project gets a short write-up here: what we considered, the trade-offs, and why we picked what we picked. The point is that any choice in this repo should be something you can defend in an interview — not just something that happens to work.
+
+**Format:** `NNNN-short-title.md`, each with:
+- **Context** — the question we were actually answering
+- **Options considered** — the realistic alternatives, with their real pros/cons
+- **Decision** — what we picked
+- **Why** — the specific reasons that tipped it, given our constraints and goal
+- **Trade-offs accepted** — what we're consciously giving up
+
+New entries get added as we make new calls through the project. None of these are locked in forever — if a later stage proves one wrong, we add a new entry explaining the change rather than quietly editing the old one (same spirit as an engineering team's own decision log).
+
+## Index
+
+| # | Decision | Stage |
+|---|---|---|
+| [0001](0001-gpu-platform-runpod.md) | GPU rental platform: Runpod | Setup |
+| [0002](0002-base-model-qwen3-1.7b.md) | Base model: Qwen3-1.7B | Setup |
+| [0003](0003-finetuning-method-lora.md) | Fine-tuning method: LoRA | Stage 5 |
+| [0004](0004-rl-method-grpo.md) | RL method: GRPO | Stage 6 |
+| [0005](0005-serving-engine-vllm.md) | Serving engine: vLLM | Stage 8 |
+| [0006](0006-data-processing-spark-databricks.md) | Data processing: PySpark on Databricks | Stage 5 |
+| [0007](0007-streaming-kafka.md) | Streaming layer: Kafka | Stage 9 |
