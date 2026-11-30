@@ -40,3 +40,21 @@ fixed batch.
 Correction: once *total* for the whole batch, not once per sequence — that's
 the entire point. Each sequence rides along on one shared load instead of
 paying for its own.
+
+**Q: Why does GPU memory change between stages of a training step, by how much, and why?**
+Measured on an 805M-param model in fp16 (1 "model-sized copy" = 1.5 GB):
+
+| Stage | Memory | Change | Cause |
+|---|---|---|---|
+| Weight load | 1.50 GB | n/a | the weights themselves (2 bytes/param) |
+| After forward | 1.54 GB | +0.04 | activations saved for backward (small: batch of 64) |
+| After backward | 3.02 GB | +1.48 | gradients, one per weight (+1.5), saved activations freed |
+| After optimizer step | 6.02 GB | +3.00 | Adam's two buffers (momentum + variance), 1.5 GB each |
+| Peak | 7.52 GB | n/a | optimizer's temporary scratch copy (~1.5 GB) while updating; freed after |
+
+So steady state = weights + grads + 2 Adam buffers = 4 model-sized copies.
+The "16 bytes/param" rule is higher (12 GB here) because it assumes true
+mixed-precision training: fp32 master weights and fp32 Adam buffers for
+numerical stability. My script ran everything in fp16 (8 bytes/param), which
+is cheaper but riskier over long runs. Activations are tiny in this toy
+setup; in real LLM training they grow with batch size x sequence length x layers.
