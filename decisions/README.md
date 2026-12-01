@@ -22,3 +22,5 @@ New entries get added as we make new calls through the project. None of these ar
 | [0005](0005-serving-engine-vllm.md) | Serving engine: vLLM | Stage 8 |
 | [0006](0006-data-processing-spark-databricks.md) | Data processing: PySpark on Databricks | Stage 5 |
 | [0007](0007-streaming-kafka.md) | Streaming layer: Kafka | Stage 9 |
+| [0008](0008-capstone-incident-root-cause-analyzer.md) | Capstone: incident root-cause analyzer | Stage 5 onward |
+| [0009](0009-cost-budget.md) | Cost budget | All |

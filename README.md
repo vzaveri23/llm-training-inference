@@ -3,7 +3,7 @@
 Centralized repo for everything produced while working through my self-paced
 [LLM Training & Serving Roadmap](https://claude.ai/code/artifact/25c99dbd-7c0e-467f-943d-d94405e6d671):
 GPU setup, model fine-tuning, RL (GRPO), evaluation, quantization, serving
-benchmarks, and the capstone puzzle-solving project.
+benchmarks, and the capstone incident root-cause analyzer.
 
 ## Structure
 
@@ -11,7 +11,7 @@ benchmarks, and the capstone puzzle-solving project.
 decisions/              Trade-off write-ups for every architecture/tech choice (see below)
 notebooks/              Jupyter notebooks
 phase1-foundations/     Attention, GPU memory/hardware fundamentals (Stages 1-4)
-phase2-finetune/        SFT + LoRA on the capstone puzzle task
+phase2-finetune/        Incident simulator, Spark data generation, SFT + LoRA
 phase3-rl-packaging/    GRPO, evaluation, merge/quantize
 phase4-inference/       KV cache, vLLM, Kafka streaming inference
 phase5-scaleout/        Wrap-up, write-up
@@ -35,9 +35,14 @@ that happened to work.
 
 ## Capstone project
 
-A small open model (`Qwen/Qwen3-1.7B` by default) fine-tuned via LoRA SFT and
-then GRPO reinforcement learning into a puzzle-solving specialist
-(Countdown/Sudoku/logic-grid style tasks with a programmatic reward).
+A small open model (`Qwen/Qwen3-1.7B`) fine-tuned via LoRA SFT and then GRPO
+reinforcement learning into an incident root-cause analyzer: it reads logs,
+metrics and alerts from a simulated microservice system and says what broke,
+where, and in what order. The simulator injects every fault itself, so the
+true root cause is known and the reward is computed by code (root cause
+match, timeline order, cited log lines must exist). Why this project:
+[decision 0008](decisions/0008-capstone-incident-root-cause-analyzer.md).
+Cost estimate: [decision 0009](decisions/0009-cost-budget.md).
 Pipeline and results tracked across `phase2-finetune/`, `phase3-rl-packaging/`,
 and `results/`.
 

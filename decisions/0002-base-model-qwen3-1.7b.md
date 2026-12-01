@@ -1,5 +1,7 @@
 # 0002: Base model — Qwen3-1.7B
 
+> Update (see [0008](0008-capstone-incident-root-cause-analyzer.md)): the capstone task is now an incident root-cause analyzer, not a puzzle solver. The reasoning below still holds; read "puzzle task" as "the capstone task".
+
 ## Context
 Needed a small open-weights model to fine-tune end to end on a single affordable GPU, with a license that allows freely redistributing the fine-tuned result, and a modern-enough architecture that what we learn generalizes to current production models.
 

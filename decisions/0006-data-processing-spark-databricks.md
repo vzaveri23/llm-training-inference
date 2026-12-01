@@ -1,5 +1,7 @@
 # 0006: Data processing — PySpark on Databricks Community Edition
 
+> Update (see [0008](0008-capstone-incident-root-cause-analyzer.md) and [0009](0009-cost-budget.md)): the dataset is now simulated incidents, not puzzles, and Databricks Community Edition has been retired. The platform is now Databricks **Free Edition** (serverless-only, quota-limited, restricted outbound internet). The reasoning below still holds.
+
 ## Context
 Needed to generate/curate the puzzle dataset used for SFT and GRPO, and — separately and explicitly — wanted hands-on experience with the data-engineering side of the stack a target company (Databricks) is built on.
 
