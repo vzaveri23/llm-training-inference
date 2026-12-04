@@ -1,0 +1,80 @@
+{"raw": "SP HOME DEPOT STORE 8832 FREMONT CA XXXX9817", "merchant": "Home Depot", "category": "shopping", "kind": "chain", "split": "test_seen"}
+{"raw": "CASH APP*OMAR", "merchant": "Cash App", "category": "transfers", "kind": "p2p", "split": "train"}
+{"raw": "PGANDE NY", "merchant": "PG&E", "category": "utilities", "kind": "chain", "split": "train"}
+{"raw": "Zelle From Priya Smith", "merchant": "Zelle", "category": "transfers", "kind": "p2p", "split": "train"}
+{"raw": "ACH WEB 3103557", "merchant": "unknown", "category": "unknown", "kind": "no_signal", "split": "train"}
+{"raw": "SAM S BAKERY 8959 SANTA", "merchant": "Sam's Bakery", "category": "dining", "kind": "local", "split": "train"}
+{"raw": "NIKE.COM SEATTLE WA 960620504", "merchant": "Nike", "category": "shopping", "kind": "chain", "split": "test_unseen"}
+{"raw": "HOME DEPOT #94985 CHICAGO IL", "merchant": "Home Depot", "category": "shopping", "kind": "chain", "split": "train"}
+{"raw": "NORDSTROM NO 400", "merchant": "Nordstrom", "category": "shopping", "kind": "chain", "split": "train"}
+{"raw": "Venmo *Sam P", "merchant": "Venmo", "category": "transfers", "kind": "p2p", "split": "train"}
+{"raw": "CVS PHARMACY SANTA CLARA CA", "merchant": "CVS", "category": "health", "kind": "chain", "split": "train"}
+{"raw": "WINGSTOP STORE 6241", "merchant": "Wingstop", "category": "dining", "kind": "chain", "split": "val"}
+{"raw": "SWEETGREEN DENVER CO", "merchant": "Sweetgreen", "category": "dining", "kind": "chain", "split": "train"}
+{"raw": "NADIA S SUSHI", "merchant": "Nadia's Sushi", "category": "dining", "kind": "local", "split": "train"}
+{"raw": "APPLE PAY TJ MAXX NO 9380 NEW Y", "merchant": "TJ Maxx", "category": "shopping", "kind": "chain", "split": "train"}
+{"raw": "UNIQLO STORE 4650 SAN JOSE CA XXXX3964", "merchant": "Uniqlo", "category": "shopping", "kind": "chain", "split": "train"}
+{"raw": "1LIFE HEALTHCARE FREMONT CA", "merchant": "One Medical", "category": "health", "kind": "chain", "split": "train"}
+{"raw": "24 HOUR FITNESS STORE 9177 F", "merchant": "24 Hour Fitness", "category": "health", "kind": "chain", "split": "test_unseen"}
+{"raw": "Lenas Taxi 7897", "merchant": "Lena's Taxi", "category": "transport", "kind": "local", "split": "train"}
+{"raw": "GOOGLE PAY WINGSTOP #69880 SUNNYVALE CA", "merchant": "Wingstop", "category": "dining", "kind": "chain", "split": "train"}
+{"raw": "MCDONALDS STORE 8587", "merchant": "McDonald's", "category": "dining", "kind": "chain", "split": "train"}
+{"raw": "BEST BUY FREMONT CA", "merchant": "Best Buy", "category": "shopping", "kind": "chain", "split": "train"}
+{"raw": "CHEVRON #3654", "merchant": "Chevron", "category": "transport", "kind": "chain", "split": "train"}
+{"raw": "TACO BELL FREMONT C", "merchant": "Taco Bell", "category": "dining", "kind": "chain", "split": "train"}
+{"raw": "MEIJER NO 1055 MOUNTAIN VIEW CA", "merchant": "Meijer", "category": "groceries", "kind": "chain", "split": "test_seen"}
+{"raw": "ZARA SANTA CLARA CA XXXX6353", "merchant": "Zara", "category": "shopping", "kind": "chain", "split": "val"}
+{"raw": "Tst* Iness Bakery", "merchant": "Ines's Bakery", "category": "dining", "kind": "local", "split": "train"}
+{"raw": "DEBIT CARD PURCHASE 611798", "merchant": "unknown", "category": "unknown", "kind": "no_signal", "split": "test_seen"}
+{"raw": "TST* MARCOS ESPRESSO NO 8709 SAN JOSE CA", "merchant": "Marco's Espresso", "category": "coffee", "kind": "local", "split": "train"}
+{"raw": "1LIFE HEALTHCARE STORE 2862 LOS ANGELES CA XXXX3393", "merchant": "One Medical", "category": "health", "kind": "chain", "split": "train"}
+{"raw": "SPROUTS FARMERS MARKET", "merchant": "Sprouts Farmers Market", "category": "groceries", "kind": "chain", "split": "val"}
+{"raw": "WALGREENS SAN FRANCISCO CA 4403733", "merchant": "Walgreens", "category": "health", "kind": "chain", "split": "train"}
+{"raw": "PY *GOOGLE *GOOGLE", "merchant": "Google", "category": "subscriptions", "kind": "chain", "split": "train"}
+{"raw": "PY *THE HOME DEPOT BROOKLYN NY", "merchant": "Home Depot", "category": "shopping", "kind": "chain", "split": "test_seen"}
+{"raw": "GOOGLE PAY LABCORP STORE 7330 F", "merchant": "LabCorp", "category": "health", "kind": "chain", "split": "train"}
+{"raw": "PY *OMAR S TACOS NO 5486", "merchant": "Omar's Tacos", "category": "dining", "kind": "local", "split": "train"}
+{"raw": "PY *24 HOUR FITNESS SANTA CLARA CA 0977481", "merchant": "24 Hour Fitness", "category": "health", "kind": "chain", "split": "test_unseen"}
+{"raw": "APLPAY LABCORP 8951 OAKLAND CA", "merchant": "LabCorp", "category": "health", "kind": "chain", "split": "train"}
+{"raw": "Uber Eats Ny", "merchant": "Uber Eats", "category": "dining", "kind": "chain", "split": "test_unseen"}
+{"raw": "Paypal *Quest Diagnosti", "merchant": "Quest Diagnostics", "category": "health", "kind": "chain", "split": "train"}
+{"raw": "COSTCO WHSE NO 8369", "merchant": "Costco", "category": "groceries", "kind": "chain", "split": "val"}
+{"raw": "GUS S HARDWARE CHICAGO IL", "merchant": "Gus's Hardware", "category": "shopping", "kind": "local", "split": "train"}
+{"raw": "REI.COM STORE 3049 SAN JOSE CA 53860276", "merchant": "REI", "category": "shopping", "kind": "chain", "split": "test_unseen"}
+{"raw": "INSTACART 201215", "merchant": "Instacart", "category": "groceries", "kind": "chain", "split": "train"}
+{"raw": "CKO*99 RANCH MARKET STORE 4547 FREMONT CA", "merchant": "99 Ranch Market", "category": "groceries", "kind": "chain", "split": "test_unseen"}
+{"raw": "ALBERTSONS NO 5042", "merchant": "Albertsons", "category": "groceries", "kind": "chain", "split": "train"}
+{"raw": "Wingstop Seattle Wa Xxxx878", "merchant": "Wingstop", "category": "dining", "kind": "chain", "split": "train"}
+{"raw": "Apple Cash Sent Money 1189", "merchant": "Apple Cash", "category": "transfers", "kind": "p2p", "split": "train"}
+{"raw": "BLUEBOTTLE XXXX2169", "merchant": "Blue Bottle Coffee", "category": "coffee", "kind": "chain", "split": "test_unseen"}
+{"raw": "PLANET FITNESS OAKL", "merchant": "Planet Fitness", "category": "health", "kind": "chain", "split": "train"}
+{"raw": "KROGER 5620 OAKLAND CA", "merchant": "Kroger", "category": "groceries", "kind": "chain", "split": "train"}
+{"raw": "Devs Espresso", "merchant": "Dev's Espresso", "category": "coffee", "kind": "local", "split": "test_seen"}
+{"raw": "IKEA NO 1237", "merchant": "IKEA", "category": "shopping", "kind": "chain", "split": "train"}
+{"raw": "CALTRAIN", "merchant": "Caltrain", "category": "transport", "kind": "chain", "split": "train"}
+{"raw": "WALMART", "merchant": "Walmart", "category": "shopping", "kind": "chain", "split": "train"}
+{"raw": "Cvs Store 4518", "merchant": "CVS", "category": "health", "kind": "chain", "split": "train"}
+{"raw": "SQ *JOAQUINS SUSHI SANTA CLARA CA", "merchant": "Joaquin's Sushi", "category": "dining", "kind": "local", "split": "train"}
+{"raw": "BURGER KING SANTA CLA", "merchant": "Burger King", "category": "dining", "kind": "chain", "split": "train"}
+{"raw": "SEPHORA 9381 BROOKLYN NY", "merchant": "Sephora", "category": "shopping", "kind": "chain", "split": "train"}
+{"raw": "PY *STARBUCKS COFFEE", "merchant": "Starbucks", "category": "coffee", "kind": "chain", "split": "train"}
+{"raw": "RITE AID #61688 PALO ALTO CA", "merchant": "Rite Aid", "category": "health", "kind": "chain", "split": "test_unseen"}
+{"raw": "SHELL SERVICE STATION CHICAGO IL", "merchant": "Shell", "category": "transport", "kind": "chain", "split": "train"}
+{"raw": "Paypal *Macys Store 3340 Brooklyn Ny", "merchant": "Macy's", "category": "shopping", "kind": "chain", "split": "test_seen"}
+{"raw": "TRADER JOES STORE 5550", "merchant": "Trader Joe's", "category": "groceries", "kind": "chain", "split": "train"}
+{"raw": "HANA S GROCERY NO 2342 AUSTIN TX", "merchant": "Hana's Grocery", "category": "groceries", "kind": "local", "split": "test_unseen"}
+{"raw": "MEIJER STORE 1392", "merchant": "Meijer", "category": "groceries", "kind": "chain", "split": "train"}
+{"raw": "HOME DEPOT SUNNYVALE CA", "merchant": "Home Depot", "category": "shopping", "kind": "chain", "split": "train"}
+{"raw": "ORANGETHEORY STORE 3570", "merchant": "Orangetheory", "category": "health", "kind": "chain", "split": "test_seen"}
+{"raw": "RITUAL COFFEE SAN JOSE CA", "merchant": "Ritual Coffee Roasters", "category": "coffee", "kind": "chain", "split": "train"}
+{"raw": "HULU XXXX3378", "merchant": "Hulu", "category": "subscriptions", "kind": "chain", "split": "test_unseen"}
+{"raw": "STAPLES #86655", "merchant": "Staples", "category": "shopping", "kind": "chain", "split": "test_unseen"}
+{"raw": "POS 69092007", "merchant": "unknown", "category": "unknown", "kind": "no_signal", "split": "test_seen"}
+{"raw": "BAO S CAFE AUSTIN TX", "merchant": "Bao's Cafe", "category": "coffee", "kind": "local", "split": "test_unseen"}
+{"raw": "GOOGLE PAY MEIJER PALO ALTO CA", "merchant": "Meijer", "category": "groceries", "kind": "chain", "split": "train"}
+{"raw": "TST* CLEOS DUMPLINGS NO 5086 AUSTIN TX", "merchant": "Cleo's Dumplings", "category": "dining", "kind": "local", "split": "test_seen"}
+{"raw": "PY *PHILZ COFFEE", "merchant": "Philz Coffee", "category": "coffee", "kind": "chain", "split": "train"}
+{"raw": "EXXON SUNNYVALE CA", "merchant": "Exxon Mobil", "category": "transport", "kind": "chain", "split": "train"}
+{"raw": "SQ *MAYA S TACOS 3024", "merchant": "Maya's Tacos", "category": "dining", "kind": "local", "split": "train"}
+{"raw": "STARBUCKS COFFEE 5841", "merchant": "Starbucks", "category": "coffee", "kind": "chain", "split": "test_seen"}
+{"raw": "TJMAXX NO 1666 AUSTIN TX", "merchant": "TJ Maxx", "category": "shopping", "kind": "chain", "split": "train"}

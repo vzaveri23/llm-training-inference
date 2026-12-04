@@ -29,3 +29,6 @@ wandb/
 # OS/editor
 .DS_Store
 .vscode/
+
+# Generated datasets (reproducible from the generator)
+data/
