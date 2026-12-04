@@ -1,4 +1,6 @@
-# 0008: Capstone project — incident root-cause analyzer
+# 0008: Capstone project — incident root-cause analyzer (SUPERSEDED by 0010)
+
+> Superseded by [0010](0010-capstone-transaction-enrichment.md): the project changed to transaction enrichment for a stronger customer-facing story. Kept for the record, not edited otherwise.
 
 ## Context
 The original capstone was a puzzle solver (Countdown/Sudoku/logic grid). It teaches the right concepts, but the result isn't something anyone would use or deploy. The goal changed to: keep the exact same concepts (Spark data generation, LoRA SFT, GRPO with a verifiable reward, vLLM serving, Kafka streaming), but pick a task that is practical, niche, fun to build, and credible to engineers.

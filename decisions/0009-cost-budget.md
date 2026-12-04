@@ -1,6 +1,6 @@
 # 0009: Cost budget and where the money goes
 
-Status: **estimate, written before Stage 5.** Replace estimates with measured numbers as each stage finishes (table at the bottom).
+Status: **estimate, written before Stage 5.** Revised Dec 3 after the project changed to transaction enrichment (0010): inputs are short strings instead of long logs, so SFT should cost less. The $25 budget stays until we have measured numbers. Replace estimates with measured numbers as each stage finishes (table at the bottom).
 
 ## Context
 We want to know the end-to-end cost of the capstone before spending it, and decide what to do if an assumption turns out wrong.
@@ -16,7 +16,7 @@ We want to know the end-to-end cost of the capstone before spending it, and deci
 | Stage | What runs | Hours (low-high) |
 |---|---|---|
 | 5 — dataset | Simulator + Spark job on Databricks (no GPU) | 0 |
-| 5 — LoRA SFT | A few thousand incidents, long inputs, ~2 epochs | 2-4 |
+| 5 — LoRA SFT | A few thousand to tens of thousands of short examples, ~2 epochs | 1-3 |
 | 6 — GRPO | Many sampled completions per prompt; slowest and least certain | 5-10 |
 | 7 — eval, merge, FP8 | Score 3 checkpoints, merge, quantize, re-score | 1-2 |
 | 8 — vLLM serve + benchmarks | Serve both models, run sweeps | 1-2 |

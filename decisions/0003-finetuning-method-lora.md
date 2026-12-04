@@ -1,6 +1,6 @@
 # 0003: Fine-tuning method — LoRA
 
-> Update (see [0008](0008-capstone-incident-root-cause-analyzer.md)): the capstone task is now an incident root-cause analyzer, not a puzzle solver. The reasoning below still holds; read "puzzle" as "the capstone task".
+> Update (see [0010](0010-capstone-transaction-enrichment.md)): the capstone task is now transaction enrichment, not a puzzle solver. The reasoning below still holds; read "puzzle" as "the capstone task".
 
 ## Context
 Needed to adapt the base model to the puzzle task (teach it a step-by-step solving style) without full-parameter retraining, which is overkill in both memory and compute for a narrow, single-task adaptation.

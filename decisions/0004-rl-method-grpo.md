@@ -1,6 +1,6 @@
 # 0004: RL method — GRPO
 
-> Update (see [0008](0008-capstone-incident-root-cause-analyzer.md)): the verifier is now the incident-diagnosis reward (root cause, timeline order, cited log lines exist), not a puzzle checker. The reasoning below still holds.
+> Update (see [0010](0010-capstone-transaction-enrichment.md)): the verifier is now the transaction-enrichment reward (merchant and category match, with credit for a correct "unknown"), not a puzzle checker. The reasoning below still holds.
 
 ## Context
 After SFT, we want to push the model to actually get more puzzles right, optimizing directly against a reward we can compute automatically (a verifier function) rather than against a fixed set of example solutions — and without a budget for human-labeled preference data.
