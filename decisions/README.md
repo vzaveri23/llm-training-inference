@@ -27,3 +27,4 @@ New entries get added as we make new calls through the project. None of these ar
 | [0010](0010-capstone-transaction-enrichment.md) | Capstone: transaction enrichment | Stage 5 onward |
 | [0011](0011-category-taxonomy.md) | Category taxonomy | Stage 5 |
 | [0012](0012-reward-function.md) | Reward function: three-way score, tunable penalty | Stage 5-6 |
+| [0013](0013-prompt-and-baseline-protocol.md) | Prompt format and baseline protocol | Stage 5 |
