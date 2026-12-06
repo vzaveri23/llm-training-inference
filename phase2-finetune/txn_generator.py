@@ -383,8 +383,14 @@ def split_for(m, raw, seed):
     return "train" if h < 0.8 else ("val" if h < 0.9 else "test_seen")
 
 
-def generate_for_merchant(m, seed=0, scale=1.0):
-    """All rows for one merchant. Deterministic in (seed, merchant)."""
+def generate_for_merchant(m, seed=0, scale=1.0, split_seed=None):
+    """All rows for one merchant. Deterministic in (seed, merchant).
+
+    `seed` decides which strings are generated. `split_seed` decides which
+    merchants are held out and which split a row lands in; it defaults to
+    `seed`. To make MORE training data without touching the test sets, vary
+    `seed` and keep `split_seed` fixed (the Spark job does this)."""
+    split_seed = seed if split_seed is None else split_seed
     rng = random.Random(f"{seed}|{m.canonical}")
     n = max(1, int(round(rng.randint(*m.rows) * scale)))
     rows = []
@@ -397,7 +403,7 @@ def generate_for_merchant(m, seed=0, scale=1.0):
             raw = render_merchant(m, rng)
         rows.append({
             "raw": raw, "merchant": m.canonical, "category": m.category,
-            "kind": m.kind, "split": split_for(m, raw, seed),
+            "kind": m.kind, "split": split_for(m, raw, split_seed),
         })
     return rows
 
