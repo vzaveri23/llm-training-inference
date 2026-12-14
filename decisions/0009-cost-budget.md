@@ -42,8 +42,9 @@ Start on the L4, measure the first stages, and revisit GPU choice before the ful
 ## Actual spend log (fill in as we go)
 | Stage | Estimated hours | Actual hours | Actual cost | Notes |
 |---|---|---|---|---|
-| 4 (memory test) | n/a | | | |
-| 5 SFT | 2-4 | | | |
+| 4 (memory test) | n/a | not tracked | not tracked | |
+| 5 baseline | n/a | about 0.2 | about $0.15 | Dec 5: model download, 800 replies in 23 s |
+| 5 SFT | 2-4 | about 0.9 (pod session) | about $0.61 | Dec 14: balance $27.76 -> $27.18 before stop. Setup, timing run, 600 training steps (about 15 min of compute), three ~5 min startup/validation stalls, scoring. Measured speed 1.5 s/step; a full 1,706-step epoch would be about 45 min of compute plus stalls |
 | 6 GRPO | 5-10 | | | |
 | 7 | 1-2 | | | |
 | 8 | 1-2 | | | |
