@@ -39,7 +39,7 @@ def sample_rows(seed, scale, n_per_split):
     return picked
 
 
-def generate(model_path, rows, batch_size, max_new_tokens):
+def generate(model_path, rows, batch_size, max_new_tokens, adapter=None):
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
@@ -47,7 +47,11 @@ def generate(model_path, rows, batch_size, max_new_tokens):
     tok.padding_side = "left"  # decoder-only models must be padded on the left
     model = AutoModelForCausalLM.from_pretrained(
         model_path, torch_dtype=torch.bfloat16, device_map="cuda"
-    ).eval()
+    )
+    if adapter:  # fine-tuned: add the trained LoRA matrices, then fold them into the weights
+        from peft import PeftModel
+        model = PeftModel.from_pretrained(model, adapter).merge_and_unload()
+    model.eval()
 
     out, t0 = [], time.time()
     for i in range(0, len(rows), batch_size):
@@ -132,6 +136,7 @@ def main():
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--scale", type=float, default=3.0)
     ap.add_argument("--outdir", default="outputs")
+    ap.add_argument("--adapter", default=None, help="path to a trained LoRA adapter (SFT/GRPO)")
     ap.add_argument("--score-only", action="store_true")
     a = ap.parse_args()
 
@@ -141,7 +146,7 @@ def main():
     if not a.score_only:
         rows = sample_rows(a.seed, a.scale, a.n)
         print(f"generating {len(rows)} replies with {a.model} ...", flush=True)
-        records = generate(a.model, rows, a.batch_size, a.max_new_tokens)
+        records = generate(a.model, rows, a.batch_size, a.max_new_tokens, a.adapter)
         with open(path, "w") as f:
             for r in records:
                 f.write(json.dumps(r) + "\n")
@@ -149,7 +154,7 @@ def main():
     with open(path) as f:
         records = [json.loads(line) for line in f]
 
-    table(records, f"{a.name}: {a.model}")
+    table(records, f"{a.name}: {a.model}" + (f" + {a.adapter}" if a.adapter else ""))
     floor_row(records)
     show_examples(records)
 

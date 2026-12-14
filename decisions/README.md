@@ -29,3 +29,4 @@ New entries get added as we make new calls through the project. None of these ar
 | [0012](0012-reward-function.md) | Reward function: three-way score, tunable penalty | Stage 5-6 |
 | [0013](0013-prompt-and-baseline-protocol.md) | Prompt format and baseline protocol | Stage 5 |
 | [0014](0014-spark-data-job.md) | Spark data job: shards, leakage guard, outputs | Stage 5 |
+| [0015](0015-sft-setup.md) | SFT setup: LoRA settings, hand-written loop, answer-only loss | Stage 5 |
